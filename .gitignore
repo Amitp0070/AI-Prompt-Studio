@@ -1,0 +1,19 @@
+# Root safety-net ignores. Each project (backend/, frontend/) also ships its
+# own .gitignore which git honours within those subdirectories.
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Secrets — never commit real env files or keys (examples are kept)
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+backend/storage/*.key
+
+# Dependencies / build output
+**/vendor/
+**/node_modules/
+**/.next/
